@@ -1,3 +1,5 @@
+> A complete LLM evaluation system built for BeyondChats internship assignment.  
+> Evaluates AI responses for semantic relevance, hallucinations, and token cost — optimized for real-time production workloads.
 BeyondChats — LLM Evaluation Pipeline
 
 A production-oriented pipeline designed to evaluate LLM responses in real time using:
@@ -168,6 +170,7 @@ Store evaluation metrics in a time-series DB
 
 Sameer Pathania
 Applied for: BeyondChats Part-Time Internship (LLM Systems)
+
 
 
 
