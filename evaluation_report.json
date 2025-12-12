@@ -1,0 +1,43 @@
+{
+  "user_message": "what is the cost of one circle of IVF/ICSI at your facility?",
+  "assistant_response": "A complete [IVF](https:\\/\\/www.drmalpani.com\\/knowledge-center\\/articles\\/what-you-need-to-know-about-ivf) cycle at our clinic, including [ICSI](https:\\/\\/www.drmalpani.com\\/knowledge-center\\/articles\\/icsi-comprehensive-affordable-icsi-services) and a blastocyst transfer, costs approximately Rs 3,00,000. Medications would typically cost about Rs 1,45,000 more, and embryo freezing and storage are additional. For a specific quotation based on your individual needs, it's best to [book a consultation call](https:\\/\\/pages.razorpay.com\\/ivfconsultation).",
+  "relevance": {
+    "overall_similarity": 0.14965755454742588,
+    "coverage": 0.0,
+    "sentence_support": [
+      {
+        "sentence": "A complete [IVF](https:\\/\\/www.drmalpani.com\\/knowledge-center\\/articles\\/what-you-need-to-know-about-ivf) cycle at our clinic, including [ICSI](https:\\/\\/www.drmalpani.com\\/knowledge-center\\/articles\\/icsi-comprehensive-affordable-icsi-services) and a blastocyst transfer, costs approximately Rs 3,00,000.",
+        "max_similarity": 0.22577905650620045
+      },
+      {
+        "sentence": "Medications would typically cost about Rs 1,45,000 more, and embryo freezing and storage are additional.",
+        "max_similarity": 0.1453584083190115
+      },
+      {
+        "sentence": "For a specific quotation based on your individual needs, it's best to [book a consultation call](https:\\/\\/pages.razorpay.com\\/ivfconsultation).",
+        "max_similarity": 0.07783519881706566
+      }
+    ]
+  },
+  "hallucination": {
+    "claims": [
+      "A complete [IVF](https:\\/\\/www.drmalpani.com\\/knowledge-center\\/articles\\/what-you-need-to-know-about-ivf) cycle at our clinic, including [ICSI](https:\\/\\/www.drmalpani.com\\/knowledge-center\\/articles\\/icsi-comprehensive-affordable-icsi-services) and a blastocyst transfer, costs approximately Rs 3,00,000.",
+      "Medications would typically cost about Rs 1,45,000 more, and embryo freezing and storage are additional."
+    ],
+    "unsupported_claims": [
+      {
+        "claim": "A complete [IVF](https:\\/\\/www.drmalpani.com\\/knowledge-center\\/articles\\/what-you-need-to-know-about-ivf) cycle at our clinic, including [ICSI](https:\\/\\/www.drmalpani.com\\/knowledge-center\\/articles\\/icsi-comprehensive-affordable-icsi-services) and a blastocyst transfer, costs approximately Rs 3,00,000.",
+        "similarity": 0.22619649488698404
+      },
+      {
+        "claim": "Medications would typically cost about Rs 1,45,000 more, and embryo freezing and storage are additional.",
+        "similarity": 0.14452053632569717
+      }
+    ],
+    "hallucination_score": 1.0
+  },
+  "latency_cost": {
+    "tokens": 129,
+    "estimated_cost_usd": 0.00025800000000000004
+  }
+}
